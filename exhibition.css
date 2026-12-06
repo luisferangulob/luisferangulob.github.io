@@ -101,3 +101,40 @@ body .publication{border:1px solid var(--line);padding:22px 18px;margin:12px 0}
 body .publication:hover{border-color:var(--gold)}
 @media(max-width:760px){body .exhibit-links{width:100%;justify-content:flex-start}body .actions{gap:12px}body .jump,body .inline-links{gap:10px}}
 @media(prefers-reduced-motion:reduce){body a{transition:none!important}}
+
+
+/* Global retractable navigation and historical animation exhibit. */
+.portfolio-rail-toggle{position:fixed;left:0;top:44%;z-index:12;min-height:48px;width:36px;padding:8px 5px;background:#13182cf5;border:1px solid var(--line);border-left:0;color:var(--ink);cursor:pointer;font:600 12px system-ui;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:none;letter-spacing:.08em}
+.portfolio-rail-toggle:hover,.portfolio-rail-toggle:focus-visible{color:var(--gold);border-color:var(--gold)}
+.portfolio-rail{position:fixed;inset:0 auto 0 0;width:min(320px,88vw);z-index:14;background:#101526fa;color:var(--ink);border-right:1px solid #8493b065;box-shadow:18px 0 64px #0006;overflow-y:auto;overscroll-behavior:contain;padding:24px 24px 32px;transform:translateX(-105%);visibility:hidden;transition:transform .22s ease,visibility .22s}
+.portfolio-rail.is-open{visibility:visible;transform:translateX(0)}
+.portfolio-rail-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.portfolio-rail-top strong{font:600 19px system-ui;letter-spacing:.1em}
+.portfolio-rail-top strong span{color:var(--gold)}
+.portfolio-rail-close{background:none;color:var(--ink);border:1px solid var(--line);width:42px;height:42px;font:22px system-ui;cursor:pointer}
+.portfolio-rail nav{display:grid;gap:2px;width:100%;font-size:14px}
+.portfolio-rail .rail-label{font:600 10px/1.5 system-ui;letter-spacing:.15em;color:var(--muted);text-transform:uppercase;margin:18px 0 5px}
+.portfolio-rail nav a{display:block;padding:10px 10px;min-height:42px;border-left:2px solid transparent;line-height:1.4;color:var(--ink);text-decoration:none}
+.portfolio-rail nav a:hover,.portfolio-rail nav a[aria-current="page"],.portfolio-rail nav a[aria-current="location"]{border-left-color:currentColor;background:#b6a0eb16}
+.portfolio-rail nav a.rail-plant{color:var(--teal)}.portfolio-rail nav a.rail-math{color:var(--violet)}.portfolio-rail nav a.rail-mars{color:var(--copper)}.portfolio-rail nav a.rail-cv{color:var(--gold)}
+.portfolio-rail .rail-sub a{font-size:12px;color:var(--muted);min-height:34px;padding:6px 10px 6px 18px}
+.portfolio-rail .rail-sub{border-left:1px solid var(--line);margin-left:8px}
+.portfolio-rail-backdrop{position:fixed;inset:0;background:#0007;z-index:13;border:0;padding:0;cursor:pointer}
+.portfolio-rail-backdrop[hidden]{display:none}
+.portfolio-rail-ready .section-index,.portfolio-rail-ready .article-intro .jump{display:none}
+.portfolio-rail-ready .section-layout{display:block;width:min(1180px,88vw)}
+.portfolio-rail-ready .section-content>.frame{width:auto}
+.portfolio-motion{padding:64px 0 72px;border-top:1px solid var(--line);scroll-margin-top:110px;--accent:var(--teal)}
+.portfolio-motion h2{font-size:clamp(38px,5.5vw,72px);margin:12px 0 18px}
+.portfolio-motion>p:not(.kicker){max-width:72ch;color:var(--muted)}
+.motion-exhibits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:30px}
+.motion-exhibits article{min-width:0;border-top:1px solid var(--teal);padding:18px 0}
+.motion-exhibits h3{font:400 clamp(24px,3vw,36px)/1.15 Georgia;margin:18px 0 12px}
+.motion-exhibits p{font-size:14px;color:var(--muted)}
+.motion-preview{display:grid;place-items:center;aspect-ratio:16/10;background:radial-gradient(ellipse,#20474340,transparent 75%);border:1px solid var(--line);overflow:hidden}
+.motion-preview img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.motion-exhibits button{min-height:44px;padding:10px 16px;background:#090d1e99;color:var(--teal);border:1px solid var(--teal);border-radius:0;font:550 14px system-ui;cursor:pointer}
+.motion-exhibits button:hover{background:#69c9bc22}
+.motion-exhibits .motion-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:15px}
+@media(max-width:760px){.portfolio-rail-toggle{top:auto;bottom:16px;left:12px;width:auto;min-height:44px;padding:8px 14px;writing-mode:horizontal-tb;border:1px solid var(--line)}.portfolio-rail{padding:20px}.motion-exhibits{grid-template-columns:1fr}.portfolio-motion{padding:48px 0}.portfolio-rail-ready .section-layout{width:88vw}}
+@media(prefers-reduced-motion:reduce){.portfolio-rail{transition:none}}
