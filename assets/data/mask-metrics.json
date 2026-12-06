@@ -1,0 +1,46 @@
+[
+  {
+    "model": "Model2",
+    "ap50": 0.6257322599944003,
+    "meanAP": 0.44023216297926515,
+    "precision": 0.5510204081632653,
+    "recall": 0.6136363636363636,
+    "matched": 27,
+    "count": 44,
+    "retained": 49,
+    "unmatched": 22
+  },
+  {
+    "model": "Model3",
+    "ap50": 0.6199997581306732,
+    "meanAP": 0.47409909424547936,
+    "precision": 0.3764705882352941,
+    "recall": 0.7272727272727273,
+    "matched": 32,
+    "count": 44,
+    "retained": 85,
+    "unmatched": 53
+  },
+  {
+    "model": "Model4",
+    "ap50": 9.790036353668325e-06,
+    "meanAP": 9.790036353668326e-07,
+    "precision": 0.00029086678301337986,
+    "recall": 0.022727272727272728,
+    "matched": 1,
+    "count": 44,
+    "retained": 3438,
+    "unmatched": 3437
+  },
+  {
+    "model": "Model5",
+    "ap50": 0.797973171863781,
+    "meanAP": 0.6194676572041355,
+    "precision": 0.5064935064935064,
+    "recall": 0.8863636363636364,
+    "matched": 39,
+    "count": 44,
+    "retained": 77,
+    "unmatched": 38
+  }
+]

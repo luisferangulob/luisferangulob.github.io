@@ -1,0 +1,31 @@
+/* Preserve the approved canvas between section boundaries. */
+.study-shell .study .instrument {
+  background:radial-gradient(ellipse at 36% 38%, #121d32e8, #121d3298 65%, #11192c14 100%);
+  border-inline:0;
+  border-bottom:0;
+}
+.study-shell .study .stat-chart { padding:1.1rem 0 .5rem; }
+.study-shell .home-profile,.study-shell .home-profile .profile-body { background:transparent; }
+.study-shell .home-profile:before,.study-shell .home-profile:after { content:none; }
+.study-shell .home-profile.frame { width:min(1180px,88vw); margin-inline:auto; }
+.study-shell .stat-figure img { width:100%; height:auto; }
+.stat-control-row { display:flex; flex-wrap:wrap; gap:.65rem 1.15rem; margin-block:.7rem; }
+.stat-control-row label,.stat-inspection { display:grid; gap:.2rem; color:var(--muted); font-size:.89rem; min-width:0; max-width:100%; }
+.study-shell .stat-control-row [hidden] { display:none !important; }
+.stat-control-row input[type=range] { min-width:8rem; margin:.3rem 0; }
+.stat-control-row select,.stat-observation { min-height:36px; max-width:100%; }
+.stat-inspection { width:fit-content; max-width:100%; }
+.stat-observation { width: min(100%,52rem); text-overflow:ellipsis; }
+.stat-plot { width:100%; }
+.stat-plot svg { width:100%; display:block; }
+.stat-grid { fill:none; stroke:#8797bd5c; }
+.stat-axis-label { fill:#d0d9ec; font-size:11px; }
+.stat-point { cursor:crosshair; stroke:#10172a; stroke-width:.75; }
+.stat-point.stat-chosen { stroke:#fff3d4; stroke-width:2.25; }
+.stat-readout { min-height:2.2em; overflow-wrap:anywhere; }
+.stat-summary { margin-bottom:0; }
+@media(max-width:540px){
+  .stat-control-row { display:grid; grid-template-columns:minmax(0,1fr); gap:.45rem; }
+  .stat-inspection { width:100%; }
+  .stat-plot .stat-axis-label { font-size:10px; }
+}

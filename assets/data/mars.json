@@ -1,0 +1,178 @@
+{
+  "validation": [
+    {
+      "model": "Model2",
+      "ap50": 0.6257322599944003,
+      "meanAP": 0.44023216297926515,
+      "matched": 27,
+      "count": 44
+    },
+    {
+      "model": "Model3",
+      "ap50": 0.6199997581306732,
+      "meanAP": 0.47409909424547936,
+      "matched": 32,
+      "count": 44
+    },
+    {
+      "model": "Model4",
+      "ap50": 9.790036353668325e-06,
+      "meanAP": 9.790036353668326e-07,
+      "matched": 1,
+      "count": 44
+    },
+    {
+      "model": "Model5",
+      "ap50": 0.797973171863781,
+      "meanAP": 0.6194676572041355,
+      "matched": 39,
+      "count": 44
+    }
+  ],
+  "recall": [
+    {
+      "model": "Model2",
+      "interval": "[0,0.25) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model2",
+      "interval": "[0.25,0.5) km",
+      "count": 19,
+      "matched": 8
+    },
+    {
+      "model": "Model2",
+      "interval": "[0.5,1) km",
+      "count": 22,
+      "matched": 19
+    },
+    {
+      "model": "Model2",
+      "interval": "[1,2) km",
+      "count": 1,
+      "matched": 0
+    },
+    {
+      "model": "Model2",
+      "interval": "[2,5) km",
+      "count": 2,
+      "matched": 0
+    },
+    {
+      "model": "Model2",
+      "interval": "[5,inf) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model3",
+      "interval": "[0,0.25) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model3",
+      "interval": "[0.25,0.5) km",
+      "count": 19,
+      "matched": 14
+    },
+    {
+      "model": "Model3",
+      "interval": "[0.5,1) km",
+      "count": 22,
+      "matched": 18
+    },
+    {
+      "model": "Model3",
+      "interval": "[1,2) km",
+      "count": 1,
+      "matched": 0
+    },
+    {
+      "model": "Model3",
+      "interval": "[2,5) km",
+      "count": 2,
+      "matched": 0
+    },
+    {
+      "model": "Model3",
+      "interval": "[5,inf) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model4",
+      "interval": "[0,0.25) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model4",
+      "interval": "[0.25,0.5) km",
+      "count": 19,
+      "matched": 0
+    },
+    {
+      "model": "Model4",
+      "interval": "[0.5,1) km",
+      "count": 22,
+      "matched": 0
+    },
+    {
+      "model": "Model4",
+      "interval": "[1,2) km",
+      "count": 1,
+      "matched": 0
+    },
+    {
+      "model": "Model4",
+      "interval": "[2,5) km",
+      "count": 2,
+      "matched": 1
+    },
+    {
+      "model": "Model4",
+      "interval": "[5,inf) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model5",
+      "interval": "[0,0.25) km",
+      "count": 0,
+      "matched": 0
+    },
+    {
+      "model": "Model5",
+      "interval": "[0.25,0.5) km",
+      "count": 19,
+      "matched": 17
+    },
+    {
+      "model": "Model5",
+      "interval": "[0.5,1) km",
+      "count": 22,
+      "matched": 20
+    },
+    {
+      "model": "Model5",
+      "interval": "[1,2) km",
+      "count": 1,
+      "matched": 1
+    },
+    {
+      "model": "Model5",
+      "interval": "[2,5) km",
+      "count": 2,
+      "matched": 1
+    },
+    {
+      "model": "Model5",
+      "interval": "[5,inf) km",
+      "count": 0,
+      "matched": 0
+    }
+  ]
+}

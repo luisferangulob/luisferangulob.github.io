@@ -1,0 +1,64 @@
+[
+  {
+    "key": "never",
+    "identity": "atlas-v1-bp005-ti050-rep0",
+    "axes": 8,
+    "vertices": 2873,
+    "mins": [
+      -1.7690223919654782,
+      -2.932631845940764,
+      -18.637764120347896
+    ],
+    "maxs": [
+      3.332632438210698,
+      1.6801754113273843,
+      0.0
+    ],
+    "inputSHA256": {
+      "axis_points.npy": "a58e3465833e19139fb712db3c043c9a530212631c3113b07c052683e12005c2",
+      "axis_point_offsets.npy": "dd5bbfdbddaba05ffb24409a90c515699c73a57de437845989a6c78878e8ca23",
+      "result.json": "9d59a48194bbfdd4a58739e30e9d25c3a41321c344438dba232d77d2391ad59d"
+    }
+  },
+  {
+    "key": "always",
+    "identity": "atlas-v1-bp005-ti050-rep0",
+    "axes": 554,
+    "vertices": 53019,
+    "mins": [
+      -3.926948188317762,
+      -4.1918711708492955,
+      -18.50217184925358
+    ],
+    "maxs": [
+      3.488129688877219,
+      3.1757287054943593,
+      0.0
+    ],
+    "inputSHA256": {
+      "axis_points.npy": "8ee086974f4bd819e6c6e3d451b5261c87f94439cf6e3dd03309b2ba9f7885b1",
+      "axis_point_offsets.npy": "22c24465c477766a36bedac1f50de5a20c41efe2d11be9d4bb35763db53e0c09",
+      "result.json": "9c3a57cd7c8697395192a2d0762aad6a869df85ad28d2e6afc65c66d7736630f"
+    }
+  },
+  {
+    "key": "probabilistic",
+    "identity": "pr-atlas-v1-bp005-ti050-rp050",
+    "axes": 177,
+    "vertices": 20762,
+    "mins": [
+      -3.1273024869845,
+      -3.389905915444253,
+      -18.64138667727693
+    ],
+    "maxs": [
+      3.9142477222804377,
+      2.9895842336823724,
+      0.0
+    ],
+    "inputSHA256": {
+      "arrays.npz": "d3c05e9bc4f326e5d16e4216475f14c950ea71971a9f8e0f8b260d626e244709",
+      "result.json": "e7b0b69330ef9790794fa996474eb5dc0dc3219635a10a9e2d660fa600164607"
+    }
+  }
+]
